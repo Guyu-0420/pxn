@@ -2090,4 +2090,60 @@ check.shroot@imx95evk:~# chmod +x imx95_env_check.sh
 chmod: cannot access 'imx95_env_check.sh': No such file or directory
 root@imx95evk:~# sh ./imx95_env_check.sh
 sh: ./imx95_env_check.sh: No such file or directory
+root@imx95evk:~# pwd
+/root
+HOME=$HOME"
+ls -ld /hroot@imx95evk:~# echo "HOME=$HOME"
+HOME=/root
+ootroot@imx95evk:~# ls -ld /home /home/root /root "$HOME" 2>&1
+TOOLS ==="
+fls: cannot access '/home/root': No such file or directory
+drwxr-xr-x 3 root root 4096 Apr  5  2011 /home
+drwx------ 4 root root 4096 Mar 13 15:35 /root
+odrwx------ 4 root root 4096 Mar 13 15:35 /root
+r c in git wget curlroot@imx95evk:~# 
+root@imx95evk:~# echo "=== TOOLS ==="
+=== TOOLS ===
+ rx rz scp opkg dnf root@imx95evk:~# for c in git wget curl python3 unzip busybox base64 rx rz scp oppkg dnf apt-get ip; do
+>     if command -v "$c" >/dev/null 2>&1; then
+mand -v "$c")"
+    else
+        echo "M>         echo "FOUND   $c -> $(command -v "$c")"
+>     else
+>         echo "MISSING $c"
+>     fi
+> done
+MISSING git
+FOUND   wget -> /bin/wget
+FOUND   curl -> /bin/curl
+FOUND   python3 -> /bin/python3
+FOUND   unzip -> /bin/unzip
+FOUND   busybox -> /bin/busybox
+FOUND   base64 -> /bin/base64
+FOUND   rx -> /bin/rx
+FOUND   rz -> /bin/rz
+FOUND   scp -> /bin/scp
+MISSING opkg
+MISSING dnf
+FOUND   apt-get -> /bin/apt-get
+FOUND   ip -> /sbin/ip
+root@imx95evk:~# 
+root@imx95evk:~# echo "=== LINKS ==="
+=== LINKS ===
+root@imx95evk:~# ip link
+1: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN mode DEFAULT group default qlen 1000
+    link/loopback <MAC> brd <MAC>
+2: eth0: <NO-CARRIER,BROADCAST,MULTICAST,DYNAMIC,UP> mtu 1500 qdisc mq state DOWN mode DEFAULT group default qlen 1000
+    link/ether <MAC> brd <MAC>
+3: eth1: <NO-CARRIER,BROADCAST,MULTICAST,DYNAMIC,UP> mtu 1500 qdisc mq state DOWN mode DEFAULT group default qlen 1000
+    link/ether <MAC> brd ff:ff:ff:ff:ff:ff
+4: mlan0: <BROADCAST,MULTICAST> mtu 1500 qdisc noop state DOWN mode DEFAULT group default qlen 1000
+    link/ether <MAC> brd <MAC>
+5: uap0: <BROADCAST,MULTICAST> mtu 1500 qdisc noop state DOWN mode DEFAULT group default qlen 1000
+    link/ether <MAC> brd <MAC>
+6: wfd0: <BROADCAST,MULTICAST> mtu 1500 qdisc noop state DOWN mode DEFAULT group default qlen 1000
+    link/ether <MAC> brd <MAC>
+7: can0: <NOARP,ECHO> mtu 16 qdisc noop state DOWN mode DEFAULT group default qlen 10
+    link/can 
+root@imx95evk:~# 
 root@imx95evk:~# 
