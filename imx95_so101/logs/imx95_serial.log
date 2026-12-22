@@ -2078,4 +2078,5 @@ NXP i.MX Distro with Wayland and XWayland 6.18-wrynose imx95evk ttyLP0
 
 Type 'root' to login with superuser privileges (no password will be asked).
 
-imx95evk login: 
+imx95evk login: root
+7root@imx95evk:~# 
