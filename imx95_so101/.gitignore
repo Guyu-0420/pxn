@@ -1,0 +1,5 @@
+logs/*.raw.log
+logs/.sync-active
+logs/.sync.lock
+__pycache__/
+*.pyc

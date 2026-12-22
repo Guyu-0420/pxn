@@ -101,3 +101,24 @@ python3 imx95_standalone_runner.py \
 1. 在 PC 上用 LeRobot 遥操作录 50 条 SO-101 抓取数据并训练 `ACT`；
 2. 跑 Step 2 脚本一键导出 `act_vision_neutron.tflite` + `act_policy_head.onnx` + `act_meta.json` 拷入 i.MX 95；
 3. 在 `imx95_standalone_runner.py` 的 `ServoInterface` 中接入飞特 `scservo_sdk` 读写 `/dev/ttyACM0`，拔掉 PC，即可实现 **i.MX 95 独立离线控制 SO-101**！
+
+---
+
+## 串口日志与远程同步
+
+i.MX 95 的 Linux 控制台使用 `COM15`，参数为 `115200 8N1`。在 Windows 仓库根目录执行：
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .\imx95_so101\tools\capture_serial.ps1
+```
+
+- 可交互的脱敏日志追加到 `imx95_so101/logs/imx95_serial.log`，并每 60 秒尝试推送到远端。
+- 完整原始日志写入 `imx95_so101/logs/imx95_serial.raw.log`，该文件被 `.gitignore` 排除，不会公开。
+- 日志中的 MAC、UID、machine-id、boot-id、密码和 token 会被替换为 `<redacted>`。
+- 按 `Ctrl+C` 结束串口会话时，会再执行一次同步。
+
+仅同步现有日志：
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .\imx95_so101\tools\sync_serial_log.ps1
+```
