@@ -2079,4 +2079,15 @@ NXP i.MX Distro with Wayland and XWayland 6.18-wrynose imx95evk ttyLP0
 Type 'root' to login with superuser privileges (no password will be asked).
 
 imx95evk login: root
-7root@imx95evk:~# 
+7root@imx95evk:~# ^Vcd /home/root
+/g-sh: cd: /home/root: No such file or directory
+ithub.com/Guyu-042root@imx95evk:~# git clone https://github.com/Guyu-0420/pxn.git
+n/i-sh: git: command not found
+mx95_so101
+chmod +x imx95_env_check.root@imx95evk:~# cd /home/root/pxn/imx95_so101
+-sh: cd: /home/root/pxn/imx95_so101: No such file or directory
+check.shroot@imx95evk:~# chmod +x imx95_env_check.sh
+chmod: cannot access 'imx95_env_check.sh': No such file or directory
+root@imx95evk:~# sh ./imx95_env_check.sh
+sh: ./imx95_env_check.sh: No such file or directory
+root@imx95evk:~# 
